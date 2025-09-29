@@ -1,0 +1,12 @@
+{
+    "display_name": "Reasoning Swipe",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "",
+    "author": "Karelian",
+    "version": "1.0.0",
+    "homePage": "https://github.com/unkarelian/reasoning-swipe",
+    "auto_update": false
+}
